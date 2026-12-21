@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>ChipmunkCozy – Watch Three Chipmunks</title>
-    <meta name="description" content="ChipmunkCozy: a relaxing app for quietly watching three chipmunks stuff their cheeks, hide their food and climb about a cozy 3D cage." />
+    <title>ChipmunkCozy – Watch Three Little Chipmunks</title>
+    <meta name="description" content="ChipmunkCozy: a relaxing app for quietly watching three chipmunks stuff their cheeks, hide their food, peel grapes and climb about a cozy 3D cage." />
     <meta name="theme-color" content="#1b1814" />
+    <meta name="apple-itunes-app" content="app-id=6850178166" />
     <meta property="og:title" content="ChipmunkCozy" />
-    <meta property="og:description" content="A relaxing app for quietly watching three chipmunks in a cozy cage" />
+    <meta property="og:description" content="A relaxing app for quietly watching three little chipmunks in a cozy cage" />
     <meta property="og:image" content="https://hamcozy2026.github.io/chipmunkcozy-site/icon.png" />
     <link rel="icon" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -33,6 +34,11 @@
       .feature { background: var(--card); border-radius: 16px; padding: 18px 18px 16px; }
       .feature b { display: block; margin-bottom: 4px; }
       .feature span { color: var(--muted); font-size: 14px; word-break: keep-all; }
+      .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 40px 0 8px; }
+      .gallery figure { margin: 0; }
+      .gallery img { width: 100%; height: auto; aspect-ratio: 390 / 845; object-fit: cover; border-radius: 18px; display: block; background: #2a241d; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); }
+      .gallery figcaption { color: var(--muted); font-size: 13px; text-align: center; margin-top: 8px; }
+      .note { color: var(--muted); font-size: 13px; text-align: center; margin: 28px 0 0; word-break: keep-all; }
       footer { border-top: 1px solid rgba(255, 255, 255, 0.08); margin-top: 40px; padding-top: 20px; color: var(--muted); font-size: 13px; text-align: center; }
       footer a { color: var(--muted); }
       footer a:hover { color: var(--accent); }
@@ -42,6 +48,7 @@
         .ctas { justify-content: center; }
         .brand { justify-content: center; }
         .phone { width: min(300px, 80vw); }
+        .gallery { grid-template-columns: repeat(2, 1fr); }
       }
     </style>
   </head>
@@ -51,26 +58,35 @@
         <div>
           <div class="brand"><img src="icon.png" alt="ChipmunkCozy icon" /><h1>ChipmunkCozy</h1></div>
           <p class="lead">Sit back and watch three little chipmunks go about their day in a cozy cage.</p>
-          <p class="sub">Chacha, Sasha and Nana stuff their cheeks with acorns, peanuts and sunflower seeds, hide them away, nibble kernels off a corn cob and scurry up the trees and over the rope bridges. The camera follows them on its own, so all you have to do is leave it on.</p>
+          <p class="sub">Chacha, Sasha and Nana stuff their cheeks with acorns, peanuts and sunflower seeds until they bulge, hide their hoards, peel grapes with their tiny paws and scurry up the trees and over the rope bridges. The camera follows them on its own, so all you have to do is leave it on.</p>
           <div class="ctas">
             <a class="web" href="web/">▶ Watch in your browser</a>
-            <span class="soon">App Store · coming soon</span>
+            <span class="soon">iPhone &amp; iPad · coming soon to the App Store</span>
           </div>
         </div>
         <div class="phone">
-          <img src="screen.jpg" alt="ChipmunkCozy on an iPhone: Chacha pulling kernels off a corn cob" width="780" height="1688" />
+          <img src="screen.jpg" alt="ChipmunkCozy on an iPhone: Chacha peeling a grape" width="780" height="1691" />
         </div>
       </section>
 
       <section class="features">
-        <div class="feature"><b>🐿️ Three chipmunks</b><span>Chacha, Sasha and Nana each have their own pace. They dart about in quick bursts, sit up to keep watch and climb the big trees.</span></div>
-        <div class="feature"><b>🌰 Cheeks full of food</b><span>They cram their cheek pouches until they bulge, then dig a hiding place for the lot, and come back later to eat from their hoards.</span></div>
-        <div class="feature"><b>🌽 A treat now and then</b><span>Drop in an acorn or a peanut and they come running. A new one lands in the food bowl every minute, and there is a corn cob to work at.</span></div>
-        <div class="feature"><b>🎥 Hands-free viewing</b><span>The camera follows one chipmunk or takes turns, finding a clear view on its own. Pick how close you want to be.</span></div>
+        <div class="feature"><b>🐿️ Three chipmunks</b><span>Chacha, Sasha and Nana each have their own pace. They dart about in quick bursts, stop dead to look around, sit up on guard and climb the big trees.</span></div>
+        <div class="feature"><b>🌰 Cheeks full of food</b><span>They cram their cheek pouches until they balloon, then dig a hiding place for the lot and come back later to eat from their hoards - or raid each other's.</span></div>
+        <div class="feature"><b>🍇 A treat now and then</b><span>A new acorn and peanut land in the food bowl every minute, or drop one in yourself. There is a bunch of grapes, too: each one pulled off, peeled and the seeds spat out.</span></div>
+        <div class="feature"><b>🎥 Hands-free viewing</b><span>Follow one chipmunk or let the camera take turns, and zoom from the whole cage to a close-up of busy little cheeks.</span></div>
       </section>
 
+      <section class="gallery" aria-label="Screenshots">
+        <figure><img src="shots/shot2.jpg" alt="Sasha with cheeks stuffed full" loading="lazy" width="390" height="845" /><figcaption>Cheeks stuffed full</figcaption></figure>
+        <figure><img src="shots/shot3.jpg" alt="Chacha eating an acorn by the grapes" loading="lazy" width="390" height="845" /><figcaption>An acorn by the grapes</figcaption></figure>
+        <figure><img src="shots/shot4.jpg" alt="Nana climbing the big tree" loading="lazy" width="390" height="845" /><figcaption>Up the big tree</figcaption></figure>
+        <figure><img src="shots/shot5.jpg" alt="The whole cozy cage" loading="lazy" width="390" height="845" /><figcaption>The whole cage</figcaption></figure>
+      </section>
+
+      <p class="note">The iPhone and iPad app is free and supported by ads: after every 5 minutes of watching you can watch a short ad for 5 more minutes. The browser version has no ads.</p>
+
       <footer>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/hamcozy2026/chipmunkcozy-site/issues">Support</a>
       </footer>
     </main>
   </body>
