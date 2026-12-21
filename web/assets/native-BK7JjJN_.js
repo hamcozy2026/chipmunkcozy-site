@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DqAx-OuC.js","assets/dist-ov_VmTqP.js"])))=>i.map(i=>d[i]);
+import{r as e}from"./dist-ov_VmTqP.js";import{t}from"./preload-helper-CCwZNeid.js";import{t as n}from"./esm-CZpux0XW.js";var r=e(`App`,{web:()=>t(()=>import(`./web-DqAx-OuC.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1]))});function i(e){n.hide().catch(()=>{}),r.addListener(`appStateChange`,({isActive:t})=>e(t))}export{i as startNative};

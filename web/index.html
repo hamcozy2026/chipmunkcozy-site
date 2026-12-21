@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <!-- added to the iPhone home screen it opens full screen, without Safari's bars -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#1b1814" />
+    <link rel="icon" href="/chipmunkcozy-site/web/assets/loading-icon-CYX32Okf.jpg" />
+    <title>ChipmunkCozy</title>
+    <style>html,body{background:#1b1814;height:100%;margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;overflow:hidden}#app{position:fixed;top:0;bottom:0;left:0;right:0}#app canvas{touch-action:none;display:block}.vignette{pointer-events:none;background:radial-gradient(#0000 55%,#00000061 100%);position:fixed;top:0;bottom:0;left:0;right:0}.panel{color:#f6efe4;-webkit-backdrop-filter:blur(10px);-webkit-user-select:none;user-select:none;background:#1a16128c;border:1px solid #ffffff14;border-radius:14px;max-width:290px;padding:14px 16px;position:fixed;top:16px;left:18px}.panel h1{letter-spacing:-.2px;margin:0 0 4px;font-size:15px;font-weight:650}.phead{align-items:center;gap:8px;display:flex}.phead h1{flex:1;margin:0}#panelToggle{padding:2px 8px;font-size:13px;line-height:1.2}.pbody{margin-top:6px}.panel.collapsed{padding:8px 10px}.panel.collapsed .pbody{display:none}.panel.collapsed h1{font-size:13px}.panel .sub{opacity:.65;margin-bottom:10px;font-size:11.5px}.status{align-items:center;gap:8px;margin-bottom:12px;font-size:13px;display:flex}.status .dot{background:#9be37a;border-radius:50%;width:8px;height:8px;animation:1.6s infinite pulse;box-shadow:0 0 8px #9be37a}@keyframes pulse{50%{opacity:.35}}.btns{flex-wrap:wrap;gap:6px;margin-bottom:12px;display:flex}button{font:inherit;color:#f6efe4;cursor:pointer;background:#ffffff1a;border:1px solid #ffffff24;border-radius:8px;padding:6px 10px;font-size:12px}button:hover{background:#ffffff2e}button.on{color:#2a1d0e;background:#e9b96e;border-color:#e9b96e}.help{opacity:.8;margin:0;padding-left:16px;font-size:11.5px;line-height:1.65}.help b{color:#ffd99c;font-weight:600}.timebox{background:#ffffff0d;border-radius:10px;margin-bottom:10px;padding:8px 9px 2px}.timerow{justify-content:space-between;margin-bottom:4px;font-size:14px;font-weight:600;display:flex}.btns.tiny{gap:4px;margin-bottom:6px}.btns.tiny button{padding:3px 7px;font-size:11.5px}#hamsters{flex-direction:column;gap:5px;margin-bottom:12px;display:flex}.hrow{cursor:pointer;border:1px solid #0000;border-radius:8px;grid-template-columns:10px 38px 1fr;align-items:center;gap:7px;padding:5px 8px;font-size:12.5px;display:grid}.hrow:hover{background:#ffffff0f}.hrow.sel{background:#e9b96e29;border-color:#e9b96e73}.hrow .dot{background:#9be37a;border-radius:50%;width:8px;height:8px;animation:1.6s infinite pulse;box-shadow:0 0 8px #9be37a}.hrow .st{opacity:.85;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}#startHint{-webkit-backdrop-filter:blur(8px);color:#f6efe4;pointer-events:none;opacity:0;white-space:nowrap;background:#1a1612b8;border-radius:28px;padding:14px 22px;font-size:15px;transition:opacity .3s,transform .3s;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%)scale(.96)}#startHint.show{opacity:1;animation:2.2s ease-in-out infinite hintPulse;transform:translate(-50%,-50%)scale(1)}@keyframes hintPulse{50%{box-shadow:0 0 0 10px #e9b96e1f}}body.mobile #panel{display:none}body.mobile #app canvas{touch-action:none}#viewDist{white-space:nowrap;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));-webkit-backdrop-filter:blur(8px);-webkit-user-select:none;user-select:none;background:#1a16128c;border-radius:14px;gap:2px;padding:3px;display:none;position:fixed;transform:translate(-50%)}body.mobile #viewDist{direction:ltr;display:flex}#viewDist button{font-variant-numeric:tabular-nums;color:#f6efe4;-webkit-tap-highlight-color:transparent;background:0 0;border:none;border-radius:11px;justify-content:center;align-items:center;min-width:46px;padding:6px 10px;font-size:13px;display:flex}#viewDist button.on{color:#2a1d0e;background:#e9b96e;font-weight:650}@media (max-width:400px){#viewDist button,#pickHamster button{padding:6px 9px}}#pickHamster{left:50%;top:calc(10px + env(safe-area-inset-top));-webkit-backdrop-filter:blur(8px);-webkit-user-select:none;user-select:none;white-space:nowrap;background:#1a16128c;border-radius:14px;gap:2px;padding:3px;display:none;position:fixed;transform:translate(-50%)}body.mobile #pickHamster{display:flex}#pickHamster button{color:#f6efe4;-webkit-tap-highlight-color:transparent;background:0 0;border:none;border-radius:11px;padding:6px 12px;font-size:13px}#pickHamster button.on{color:#2a1d0e;background:#e9b96e;font-weight:650}#pickHamster .swatch{vertical-align:0;border:1px solid #ffffff8c;border-radius:50%;width:9px;height:9px;margin-right:6px;display:inline-block}#pickHamster button[data-ham]{position:relative}#pickHamster button.watching:after{content:"";background:#4ee07a;border-radius:50%;width:6px;height:6px;margin-left:-3px;animation:1.8s ease-in-out infinite watchGlow;position:absolute;top:1px;left:50%;box-shadow:0 0 4px 1px #4ee07abf}@keyframes watchGlow{50%{opacity:.55;box-shadow:0 0 2px #4ee07a80}}body.tv #pickHamster button.watching:after{animation:none}#pickHamster .fixBtn{margin-left:6px;position:relative}#pickHamster .fixBtn:before{content:"";background:#ffffff2e;width:1px;position:absolute;top:7px;bottom:7px;left:-5px}@media (max-width:480px){#pickHamster .fixBtn .txt,#pickHamster .homeBtn .txt{display:none}}#pickHamster .homeBtn{padding-top:4px;padding-bottom:4px;font-size:15px}#pickHamster .homeBtn .txt{font-size:13px}body.fixed #viewDist{display:none}#fixedHint{left:50%;bottom:calc(14px + env(safe-area-inset-bottom));-webkit-backdrop-filter:blur(8px);color:#f6efe4;white-space:nowrap;pointer-events:none;-webkit-user-select:none;user-select:none;opacity:.85;background:#1a16128c;border-radius:14px;padding:7px 14px;font-size:12.5px;display:none;position:fixed;transform:translate(-50%)}body.mobile.fixed.ready #fixedHint{display:block}@media (max-width:560px){#fixedHint{padding:6px 10px;font-size:11px}}#loader{z-index:100;padding-top:max(16vh, calc(env(safe-area-inset-top) + 40px));box-sizing:border-box;color:#f6efe4;padding-bottom:env(safe-area-inset-bottom);background:radial-gradient(at 50% 45%,#2a231c 0%,#1b1814 70%);flex-direction:column;justify-content:flex-start;align-items:center;gap:0;transition:opacity .5s,visibility 0s linear .5s;display:flex;position:fixed;top:0;bottom:0;left:0;right:0}body.ready #loader{opacity:0;visibility:hidden;pointer-events:none}#loader .icon{transform-origin:50% 92%;will-change:transform;border-radius:25px;width:112px;height:112px;animation:.6s ease-out both loaderIn,1.7s .6s infinite loaderBreathe;box-shadow:0 10px 34px #00000073,0 0 0 1px #ffffff0f}#loader .name{letter-spacing:-.3px;margin-top:20px;font-size:21px;font-weight:650}#loader .bar{background:#ffffff1f;border-radius:3px;width:150px;height:3px;margin-top:22px;position:relative;overflow:hidden}#loader .fill{transform-origin:0;will-change:transform;background:#e9b96e;border-radius:3px;transition:transform .35s ease-out;position:absolute;top:0;bottom:0;left:0;right:0;transform:scaleX(.03)}#loader .log{min-height:0;margin:18px 0 calc(20px + env(safe-area-inset-bottom));text-align:center;flex:auto;width:290px;overflow:hidden}#loader .log.overflow{-webkit-mask-image:linear-gradient(#0000 0,#000 56px);mask-image:linear-gradient(#0000 0,#000 56px)}#loader .line{white-space:nowrap;opacity:1;height:21px;font-size:13px;line-height:21px;transition:opacity .3s;animation:.3s ease-out loaderLine}#loader .line.done{opacity:.42}#loader .line.done:before{content:"✓ ";color:#9be37a}@keyframes loaderLine{0%{opacity:0;transform:translateY(8px)}}@keyframes loaderIn{0%{transform:scale(.86)}}@keyframes loaderBreathe{0%{animation-timing-function:cubic-bezier(.3,0,.4,1);transform:scale(1)}32%{animation-timing-function:cubic-bezier(.45,0,.55,1);transform:scale(1.028,1.06)translateY(-1px)}40%{animation-timing-function:cubic-bezier(.4,0,.6,1);transform:scale(1.03,1.058)translateY(-1px)}78%{animation-timing-function:ease-out;transform:scale(1.004,.992)}88%,to{transform:scale(1)}}#nutBar{right:calc(12px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));-webkit-backdrop-filter:blur(8px);-webkit-user-select:none;user-select:none;white-space:nowrap;background:#1a16128c;border-radius:14px;align-items:center;gap:2px;padding:3px;transition:opacity .4s;display:flex;position:fixed}#nutBar button{color:#f6efe4;-webkit-tap-highlight-color:transparent;background:0 0;border:none;border-radius:11px;align-items:center;gap:5px;padding:6px 10px;font-size:13px;display:flex}#nutBar button:active{color:#2a1d0e;background:#e9b96e}#nutBar .ico{flex:none;width:21px;height:21px;margin:-2px 0;display:block}#nutBar .emo{font-size:14px;line-height:1}#nutBar .count .ico{vertical-align:-4px;width:18px;height:18px;margin:0 2px 0 0;display:inline-block}#nutBar .count .emo{margin-right:3px;font-size:12px}#nutBar .count{color:#f6efe4;opacity:.85;font-variant-numeric:tabular-nums;padding:0 10px 0 4px;font-size:12px;line-height:28px;display:block}#nutBar button,#viewDist button{box-sizing:border-box;height:28px;line-height:1}body.mobile #nutBar{left:50%;right:auto;bottom:calc(56px + env(safe-area-inset-bottom));transform:translate(-50%)}@media (max-width:400px){#nutBar button{padding:6px 9px}}body:not(.ready) #nutBar{opacity:0;visibility:hidden;pointer-events:none}</style>
+    <script type="module" crossorigin src="/chipmunkcozy-site/web/assets/index-zLbJOtTX.js"></script>
+    <link rel="modulepreload" crossorigin href="/chipmunkcozy-site/web/assets/dist-ov_VmTqP.js">
+    <link rel="modulepreload" crossorigin href="/chipmunkcozy-site/web/assets/preload-helper-CCwZNeid.js">
+    <link rel="modulepreload" crossorigin href="/chipmunkcozy-site/web/assets/storage-BCvr5yv0.js">
+  </head>
+  <body>
+    <script>
+      // the app layout from the very first paint, in the app and in browsers alike (?desktop: the old panel view)
+      if (!/[?&]desktop\b/.test(location.search)) document.body.classList.add('mobile');
+    </script>
+    <div id="loader" aria-busy="true" aria-label="Loading">
+      <img class="icon" src="/chipmunkcozy-site/web/assets/loading-icon-CYX32Okf.jpg" alt="" />
+      <div class="name">ChipmunkCozy</div>
+      <div class="bar"><div class="fill"></div></div>
+      <div class="log"><div class="line">Getting the cage ready…</div></div>
+    </div>
+    <div id="app"></div>
+    <div id="pickHamster" role="group"></div>
+    <div id="viewDist" role="group">
+      <button type="button" data-dist="widest" data-i18n-label="view.widest">0.2×</button>
+      <button type="button" data-dist="farthest" data-i18n-label="view.farthest">0.3×</button>
+      <button type="button" data-dist="veryfar" data-i18n-label="view.veryfar">0.5×</button>
+      <button type="button" data-dist="far" data-i18n-label="view.far">0.7×</button>
+      <button type="button" data-dist="normal" data-i18n-label="view.normal">1×</button>
+      <button type="button" data-dist="near" data-i18n-label="view.near">2×</button>
+    </div>
+    <!-- the acorn icon (the 🌰 emoji is a chestnut): a glossy nut under a scaly cap, with its stalk -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <radialGradient id="acornNut" cx="38%" cy="30%" r="75%">
+          <stop offset="0" stop-color="#e2a45c" />
+          <stop offset="0.45" stop-color="#b8692a" />
+          <stop offset="1" stop-color="#6b3311" />
+        </radialGradient>
+        <linearGradient id="acornCap" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#b8956a" />
+          <stop offset="1" stop-color="#6c5032" />
+        </linearGradient>
+        <pattern id="acornScales" width="2.6" height="2.2" patternUnits="userSpaceOnUse">
+          <path d="M0 2.2 Q1.3 0 2.6 2.2" fill="none" stroke="#4e3a22" stroke-width="0.55" opacity="0.75" />
+        </pattern>
+        <symbol id="acornIcon" viewBox="0 0 24 24">
+          <path d="M5.6 10.4c0 6.3 3.2 10.3 6.4 11.9 3.2-1.6 6.4-5.6 6.4-11.9z" fill="url(#acornNut)" />
+          <ellipse cx="9.4" cy="14.2" rx="1.2" ry="2.6" fill="#fff" opacity="0.38" transform="rotate(12 9.4 14.2)" />
+          <path d="M12 22.3l.15 1.2" stroke="#5a2a0d" stroke-width="1" stroke-linecap="round" />
+          <path d="M3.6 10.3C3.6 6.4 7.4 4.3 12 4.3s8.4 2.1 8.4 6c0 .9-.6 1.4-1.4 1.4H5c-.8 0-1.4-.5-1.4-1.4z" fill="url(#acornCap)" />
+          <path d="M3.6 10.3C3.6 6.4 7.4 4.3 12 4.3s8.4 2.1 8.4 6c0 .9-.6 1.4-1.4 1.4H5c-.8 0-1.4-.5-1.4-1.4z" fill="url(#acornScales)" />
+          <path d="M12 4.5c0-1.4.5-2.6 1.7-3.3" fill="none" stroke="#5b4129" stroke-width="1.5" stroke-linecap="round" />
+        </symbol>
+      </defs>
+    </svg>
+    <div id="nutBar" role="group">
+      <button type="button" data-nut="acorn"><svg class="ico"><use href="#acornIcon" /></svg><span data-i18n="nut.dropAcorn">Acorn</span></button>
+      <button type="button" data-nut="peanut"><span class="emo">🥜</span><span data-i18n="nut.dropPeanut">Peanut</span></button>
+      <span class="count" id="nutCount"></span>
+    </div>
+    <div id="fixedHint"></div>
+    <div class="vignette"></div>
+    <div class="panel collapsed" id="panel">
+      <div class="phead"><h1 data-i18n="panel.title">🐹 Roborovski Observation Cage</h1><button id="panelToggle" data-i18n-title="panel.toggle" title="Expand/collapse panel">▸</button></div>
+      <div class="pbody">
+      <div class="sub" data-i18n="panel.sub">60 × 40 × 40 cm glass cage · 10 cm bedding</div>
+      <span id="status" hidden></span>
+      <div class="timebox">
+        <div class="timerow"><span id="clockText"></span><span id="foodText"></span><span id="weatherText"></span></div>
+        <div class="btns tiny">
+          <button data-weather="auto" data-i18n="weather.auto">Auto</button><button data-weather="clear">☀️</button><button data-weather="cloudy">☁️</button><button data-weather="rain">🌧️</button><button data-weather="snow">❄️</button><button data-weather="storm">⛈️</button>
+        </div>
+      </div>
+      <div id="hamsters"></div>
+      <div class="btns">
+        <button id="follow" data-i18n="btn.follow">Follow hamster</button>
+        <button id="zoomin" data-i18n="btn.zoomin">Close-up</button>
+        <button id="reset" data-i18n="btn.reset">Reset view</button>
+        <button id="sound">🔈 Click to turn on sound</button>
+      </div>
+      </div>
+    </div>
+    <div id="startHint"></div>
+  </body>
+</html>
